@@ -32,4 +32,4 @@ int main() {
 }
 ```
 ### 修改自 -- https://github.com/spencertipping/jit-tutorial/blob/master/jitproto.c
-### 擷取自魏仲彥
+### 註:擷取自魏仲彥
