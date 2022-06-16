@@ -1,5 +1,5 @@
 # 習題1:請為編譯器加上do ... while語法的程式碼
-[123]{https://github.com/QuiLinxinag/sp110b/wiki/HW1.md}
+[123]https://github.com/QuiLinxinag/sp110b/wiki/HW1.md
 ## 規則
 ```
 s=0;
