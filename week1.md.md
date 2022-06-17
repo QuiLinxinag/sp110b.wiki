@@ -21,6 +21,11 @@ $ gcc main.c sum.s -o run
 $ ./run
 sum(10)=55
 ```
+## 產生目的檔
+```
+$ gcc -c sum.c -o sum.o
+$ gcc -c main.c -o main.o
+```
 
 ## 使用 -o 參數
 
