@@ -7,7 +7,8 @@
 ## [Week3](https://github.com/QuiLinxinag/sp110b/wiki/Week3.md)
 ## [Week4](https://github.com/QuiLinxinag/sp110b/wiki/Week4.md)
 ## [Week5](https://github.com/QuiLinxinag/sp110b/wiki/Week4.md)
-## [Week8](https://github.com/QuiLinxinag/sp110b/wiki/Week8(%E4%BC%91%E6%81%AF).md)
+## Week8
+* 休息
 ## [Week12~17](https://github.com/QuiLinxinag/sp110b/wiki/Week12~17.md)
 ## Week18 
 * 期末
