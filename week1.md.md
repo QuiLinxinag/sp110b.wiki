@@ -9,6 +9,9 @@
 ```
 $ gcc sum.c
 ```
+## 產生組合語言(只做編譯便組合語言，不組譯，也不連結)
+$ gcc -S main.c -o main.s
+$ gcc -S sum.c -o sum.s
 
 ## 使用 -o 參數
 
