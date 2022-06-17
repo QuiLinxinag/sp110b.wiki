@@ -15,6 +15,12 @@ $ gcc sum.c
 $ gcc -S main.c -o main.s
 $ gcc -S sum.c -o sum.s
 ```
+## 組譯後連結
+```
+$ gcc main.c sum.s -o run
+$ ./run
+sum(10)=55
+```
 
 ## 使用 -o 參數
 
