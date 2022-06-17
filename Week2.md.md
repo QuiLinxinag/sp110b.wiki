@@ -27,4 +27,12 @@
 ![image](https://user-images.githubusercontent.com/79678137/174215933-41327bb7-45a3-4f7c-9fb1-b1975f0fdb89.png)
 ![image](https://user-images.githubusercontent.com/79678137/174215960-6df06d4d-8662-42b4-ac6b-c8b3eab008d7.png)
 ![image](https://user-images.githubusercontent.com/79678137/174216043-1c8d27f5-49ce-4ea6-a55d-e7307a6e43e7.png)
-
+## 定址模式
+cpu0的定址模式:
+1.立即定址(LDI)
+2.相對定址(LD、ST、LDB、STB)
+3.索引定址(LDR、STR、LBR、SBR)
+## 組譯器
+通常需要兩階段:
+1.決定變數的位置 
+2.相對位置
