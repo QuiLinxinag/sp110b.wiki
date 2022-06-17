@@ -9,6 +9,7 @@
 ## [Week5](https://github.com/QuiLinxinag/sp110b/wiki/Week4.md)
 ## Week8
 * 休息
-## [Week12~17](https://github.com/QuiLinxinag/sp110b/wiki/Week12~17.md)
+## Week12~17
+* 範例練習
 ## Week18 
 * 期末
